@@ -174,19 +174,6 @@ lfm2/
 - Requires context to generate accurate answers
 - May reflect biases present in training data
 
-## Citation
-
-If you use this work, please cite:
-
-```bibtex
-@misc{lfm2-arabic-qa-2025,
-  author = {Azeddin Sahir},
-  title = {LFM2-1.2B-RAG Arabic Fine-tuning with LoRA and AdaLoRA},
-  year = {2025},
-  publisher = {GitHub},
-  howpublished = {\url{https://github.com/yourusername/lfm2-arabic-qa}}
-}
-```
 
 ## Acknowledgments
 
@@ -197,7 +184,7 @@ If you use this work, please cite:
 
 ## License
 
-This project follows the licensing terms of the base model (LFM1.0). See [LICENSE](LICENSE) for details.
+This project follows the licensing terms of the base model (LFM1.0).
 
 ## Contact
 
